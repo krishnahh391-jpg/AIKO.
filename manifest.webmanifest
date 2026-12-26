@@ -1,0 +1,11 @@
+{
+  "name": "Aiko AI Chat",
+  "short_name": "Aiko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17151b",
+  "theme_color": "#17151b",
+  "icons": [
+    {"src": "/aiko-art.jpg", "sizes": "any", "type": "image/jpeg", "purpose": "any"}
+  ]
+}
